@@ -1,7 +1,7 @@
 # Atenda — open source modules
 
-Event management for [Ixaya Manager](https://github.com/Ixaya/Manager), published as one
-package per module (`modules/atenda_*`):
+Event management modules for [Ixaya Manager](https://github.com/Ixaya/Manager): one package per
+module (`modules/atenda_*`).
 
 | Module | What it does |
 |---|---|
@@ -20,11 +20,6 @@ package per module (`modules/atenda_*`):
 
 Each module is an installable `ixaya-manager-module` Composer package: see its own `README.md`,
 `composer.json` and `module.json`.
-
-## What is NOT in this repository
-
-The Atenda SaaS (control plane, tenant provisioning, billing, customer and attendee portals and the
-marketing site) is closed source. It is not published here and never will be.
 
 ## License
 
